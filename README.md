@@ -69,16 +69,16 @@ What that means for a mix of industries: outside bear markets, an equal mix of t
 ## Method
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 260, "minNodeWidth": 50, "rankSpacing": 30, "nodeSpacing": 30, "diagramPadding": 10}}}%%
 flowchart LR
-    A["Kenneth R. French Data Library<br/>49 industry portfolios and the market,<br/>daily total returns"] -->|"downloaded once,<br/>SHA-256 recorded"| B["data/<br/>(not committed)"]
-    B --> C["2006-01-03 to 2025-12-31<br/>5,031 trading days"]
-    C --> D["growth, volatility,<br/>bear markets, deepest falls"]
-    C --> E["average correlation:<br/>rolling, per bear market,<br/>noise check"]
-    D --> F["images/*.png"]
-    E --> F
-    D --> G["results/summary.json"]
-    E --> G
-    G -->|"a test checks that the README<br/>quotes these values"| H["README"]
+    A["Kenneth R. French<br/>Data Library<br/>49 industry portfolios<br/>and the market,<br/>daily total returns"] --> B["data/<br/>SHA-256 recorded,<br/>not committed<br/>2006-01-03 to 2025-12-31<br/>5,031 trading days"]
+    B --> D["growth, volatility,<br/>bear markets,<br/>deepest falls"]
+    B --> E["average correlation:<br/>rolling, per bear<br/>market, noise check"]
+    D & E --> F["images/*.png"]
+    D & E --> G["results/<br/>summary.json"]
+    G -->|"a test<br/>compares"| H["this<br/>README"]
+    H ~~~ pad["...................."]:::pad
+    classDef pad fill:none,stroke:none,color:transparent
 ```
 
 | | |
