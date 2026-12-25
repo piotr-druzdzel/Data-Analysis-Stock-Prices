@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded at run time from the Kenneth R. French Data Library, whose terms do not allow
+# redistribution: never commit it
+data/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store

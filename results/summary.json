@@ -1,0 +1,76 @@
+{
+  "data": {
+    "source": "Kenneth R. French Data Library",
+    "files": {
+      "49_Industry_Portfolios_daily_CSV.zip": {
+        "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/49_Industry_Portfolios_daily_CSV.zip",
+        "downloaded": "2026-12-25",
+        "crsp_release": "202610",
+        "sha256": "40f34cf571d1f6ae4aed9474ef4445adfdd06a34f6bd826b5830853d50d68353"
+      },
+      "F-F_Research_Data_Factors_daily_CSV.zip": {
+        "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip",
+        "downloaded": "2026-12-25",
+        "crsp_release": "202610",
+        "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa"
+      }
+    },
+    "period": [
+      "2006-01-03",
+      "2025-12-31"
+    ],
+    "trading_days": 5031,
+    "period_fingerprint": "84f58a78783df79fa8f35e52900a47908fdb24b9652d21e32dd670000ef6516a"
+  },
+  "readme": {
+    "trading_days": "5,031",
+    "crsp_release": "202610",
+    "downloaded": "2026-12-25",
+    "market_growth": "$8.29",
+    "market_cagr": "11.2%",
+    "software_growth": "$16.23",
+    "software_cagr": "15.0%",
+    "computers_growth": "$10.49",
+    "banks_growth": "$3.49",
+    "banks_cagr": "6.5%",
+    "banks_depth": "−81%",
+    "banks_years": "9.8 years",
+    "autos_before": "$2.19",
+    "autos_after": "5.7-fold",
+    "volatility_return_r": "−0.40",
+    "volatility_return_rank_r": "−0.21",
+    "coal_return": "−4.6%",
+    "coal_volatility": "53%",
+    "market_falls": "−55%, −20%, −34% and −26%",
+    "pharma_falls": "−30%, −15%, −23% and −5%",
+    "pharma_cagr": "11.3%",
+    "pharma_volatility": "17.7%",
+    "market_volatility": "19.7%",
+    "autos_first": "autos (−80%)",
+    "banks_first": "banks (−79%)",
+    "aircraft_2020": "aircraft (−58%)",
+    "autos_last": "autos (−44%)",
+    "software_last": "software (−42%)",
+    "correction_2025": "−19.5%",
+    "drawdown_table": "| Banks | −81% | Feb 2007 | Mar 2009 | Dec 2016, 9.8 years after the peak |\n| Software | −51% | Oct 2007 | Nov 2008 | Nov 2010, 3.0 years after the peak |\n| Computers | −60% | Nov 2007 | Mar 2009 | Nov 2010, 3.0 years after the peak |\n| Pharmaceuticals | −32% | May 2007 | Mar 2009 | Jan 2010, 2.7 years after the peak |\n| Autos | −81% | Jul 2007 | Mar 2009 | Aug 2013, 6.1 years after the peak |\n| Aircraft | −63% | Oct 2007 | Mar 2009 | Apr 2011, 3.6 years after the peak |\n| US market | −55% | Oct 2007 | Mar 2009 | Feb 2012, 4.4 years after the peak |",
+    "vol_2008": "40% in 2008",
+    "vol_2020": "34% in 2020",
+    "vol_calmest": "7% in 2017",
+    "vol_median_rolling": "14%",
+    "vol_peak_2008": "71% in December 2008",
+    "vol_peak_2020": "62% in May 2020",
+    "corr_calm": "0.58",
+    "corr_2007–09": "0.73",
+    "corr_2018": "0.57",
+    "corr_2020": "0.82",
+    "corr_2021–22": "0.58",
+    "corr_six": "0.79, 0.72, 0.86 and 0.64",
+    "corr_six_calm": "0.58",
+    "corr_highest": "0.87, in September 2011",
+    "days_2020": "23 trading days",
+    "calm_windows_2020": "3.5%",
+    "calm_windows_first": "13.9%",
+    "diversification_calm": "0.76",
+    "diversification_2020": "0.90"
+  }
+}
